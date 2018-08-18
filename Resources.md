@@ -16,4 +16,4 @@ Here are some additional resources for all the topics discussed during the works
 
 
 
-This wiki page is released under the [MIT License](). Copyright [Adeen Shukla](https://github.com/adeen-s)
+This wiki page is released under the [MIT License](LICENSE). Copyright [Adeen Shukla](https://github.com/adeen-s)
