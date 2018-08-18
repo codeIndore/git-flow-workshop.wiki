@@ -1,4 +1,4 @@
-### Welcome to the GDG GitHub workshop wiki!
+### Welcome to the GDG Indore GitHub workshop wiki!
 ---
 Here are some additional resources for all the topics discussed during the workshop:
 
